@@ -1,0 +1,220 @@
+/* Reset*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    line-height: 1.6;
+    background: #e45946;
+    color: #2d0968;
+}
+/* Header*/
+header {
+    background: #ff4141;
+    color: #0a1b7c;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: 
+    space-between;
+    align-items: center;
+}
+header h1 {
+    font-size: 22px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+/* hero*/
+.hero {
+    background: 
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("images/hero.jpg") center/cover no-repeat;
+    color: #2a07ee;
+    padding: 300px 30px;
+    text-align: center;
+}
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+.hero p {
+    max-width: 700px;
+    margin: auto;
+    margin-bottom: 25px;
+}
+.hero buttons a {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 25px;
+    background: #27ae60;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.hero buttons a:last-child {
+    background: #0691ee;
+}
+/*Sections*/
+section {
+    padding: 60px 40px;
+    background: #70ddf0;
+    margin-bottom: 10px;
+}
+section h2, section h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #6e0feb;
+}
+/* About-Preview*/
+.about preview {
+    text-align: center;
+}
+.about preview p {
+    max-width: 700px;
+    margin: auto;
+}
+.about preview a {
+    display: inline-block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+/* services*/
+.services.service-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px, 1fr));
+    gap: 20px;
+    margin: 30px;
+}
+/*Director's Message*/
+.direct {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 30px;
+    align-items: center;
+}
+.direct img {
+    width: 100%;
+    border-radius: 50%;
+}
+.director h3 {
+    margin-bottom: 10px;
+}
+/*Image gallery*/
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 110px;
+    margin: auto;
+}
+.gallery img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: cover;
+    transition: transform 0.3s ease;
+}
+.gallery img :hover {
+    transform: scale(1.05);
+}
+/*Video Gallery*/
+.video-gallery h2{
+    text-align: center;
+}
+.video-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px, 1fr));
+    gap: 25px;
+}
+.support a {
+    display: inline-block;
+    margin-top: 15px;
+    background: #4e4c4c;
+    color: #5d5f61;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.support a:hover {
+    background: #4e4d4d;
+}
+/* Contact form*/
+.contact-form {
+    max-width: 600px;
+    margin: auto;
+    background: #635d5d;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(139, 136, 136, 0.1);
+}
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border : 1px solid #9b9292;
+}
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #6e7275;
+    color: #e60b0b;
+    font-size: 16px;
+    border-bottom: 5px;
+    cursor:pointer; 
+}
+.contact-form button :hover {
+    background: #131414;
+}
+/*FOOTER*/
+footer{
+    background: #2f4155;
+    color: #da1616;
+    text-align: center;
+    padding: 20px;
+}
+footer p {
+    font-size: 14px;
+}
+/*RESPONSIVE DESIGN*/
+@media (max-width: 768px) {
+    nav ul {
+        display: none;
+    }
+    .hero h2 {
+        font-size: 28px;
+    }
+    .director {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+.navbar {
+    background: #0a1a44;
+    padding: 10px 0;
+}
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
